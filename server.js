@@ -82,6 +82,9 @@ app.post('/api/submit', async (req, res) => {
     return res.status(503).json({ ok: false, message: error.message.includes('not configured') ? error.message : 'Email delivery failed. Please try again shortly.' });
   }
 });
-app.use(express.static(path.join(__dirname), { extensions: ['html'], maxAge: '1h' }));
+app.use(express.static(path.join(__dirname, 'public'), {
+  extensions: ['html'],
+  maxAge: '1h'
+}));
 app.get('*', (req, res) => res.sendFile(path.join(__dirname, 'index.html')));
 app.listen(PORT, () => console.log(`QuadraFroyn site running at http://localhost:${PORT}`));
