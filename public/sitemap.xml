@@ -1,52 +1,52 @@
 
-<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
-    <!-- Official Homepage -->
     <url>
         <loc>https://quadrafroynsolutions.in/</loc>
     </url>
 
-    <!-- Company Information -->
     <url>
         <loc>https://quadrafroynsolutions.in/about</loc>
     </url>
 
-    <!-- Company Services -->
     <url>
         <loc>https://quadrafroynsolutions.in/services</loc>
     </url>
 
-    <!-- Company Projects -->
     <url>
         <loc>https://quadrafroynsolutions.in/careers</loc>
     </url>
 
-    <!-- Company Products -->
     <url>
         <loc>https://quadrafroynsolutions.in/products</loc>
     </url>
 
-    <!-- Contact Information -->
     <url>
         <loc>https://quadrafroynsolutions.in/contact</loc>
     </url>
+
     <url>
         <loc>https://quadrafroynsolutions.in/ourteam</loc>
     </url>
+
     <url>
         <loc>https://quadrafroynsolutions.in/mobile_app_development</loc>
     </url>
+
     <url>
         <loc>https://quadrafroynsolutions.in/website_development</loc>
     </url>
+
     <url>
         <loc>https://quadrafroynsolutions.in/career_guidance</loc>
     </url>
+
     <url>
         <loc>https://quadrafroynsolutions.in/ai_automation</loc>
     </url>
+
     <url>
         <loc>https://quadrafroynsolutions.in/software_development</loc>
     </url>
+
 </urlset>
