@@ -1,0 +1,10 @@
+
+# QuadraFroyn Solutions - Robots Instructions
+
+User-agent: *
+
+# Allow public website pages
+Allow: /
+
+# Sitemap location
+Sitemap: https://quadrafroynsolutions.in/sitemap.xml
