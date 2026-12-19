@@ -1,0 +1,35 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+    <!-- Official Homepage -->
+    <url>
+        <loc>https://quadrafroynsolutions.in/</loc>
+    </url>
+
+    <!-- Company Information -->
+    <url>
+        <loc>https://quadrafroynsolutions.in/about</loc>
+    </url>
+
+    <!-- Company Services -->
+    <url>
+        <loc>https://quadrafroynsolutions.in/services</loc>
+    </url>
+
+    <!-- Company Projects -->
+    <url>
+        <loc>https://quadrafroynsolutions.in/projects</loc>
+    </url>
+
+    <!-- Company Products -->
+    <url>
+        <loc>https://quadrafroynsolutions.in/products</loc>
+    </url>
+
+    <!-- Contact Information -->
+    <url>
+        <loc>https://quadrafroynsolutions.in/contact</loc>
+    </url>
+
+</urlset>
