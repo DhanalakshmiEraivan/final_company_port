@@ -19,7 +19,7 @@
 
     <!-- Company Projects -->
     <url>
-        <loc>https://quadrafroynsolutions.in/projects</loc>
+        <loc>https://quadrafroynsolutions.in/careers</loc>
     </url>
 
     <!-- Company Products -->
@@ -31,5 +31,22 @@
     <url>
         <loc>https://quadrafroynsolutions.in/contact</loc>
     </url>
-
+    <url>
+        <loc>https://quadrafroynsolutions.in/ourteam</loc>
+    </url>
+    <url>
+        <loc>https://quadrafroynsolutions.in/mobile_app_development</loc>
+    </url>
+    <url>
+        <loc>https://quadrafroynsolutions.in/website_development</loc>
+    </url>
+    <url>
+        <loc>https://quadrafroynsolutions.in/career_guidance</loc>
+    </url>
+    <url>
+        <loc>https://quadrafroynsolutions.in/ai_automation</loc>
+    </url>
+    <url>
+        <loc>https://quadrafroynsolutions.in/software_development</loc>
+    </url>
 </urlset>
